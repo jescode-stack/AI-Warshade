@@ -1,0 +1,17 @@
+# AI Warshade: The 7th Weapon · AI战影：第七武器
+
+> A science fiction feature screenplay by Lin Zhou (林舟), first draft v4. In the year 2825, a digital double asks his human original to help him escape the Cloudverse. A story about AI autonomy, memory and the right to choose a future.
+
+## Screenplay
+- [Chinese original · 中文电影剧本](https://ai-warshade.triplecity128.chatgpt.site/screenplay-zh.md)
+- [English translation · 电影剧本英文全译](https://ai-warshade.triplecity128.chatgpt.site/screenplay-en.md)
+- [Film home in Chinese](https://ai-warshade.triplecity128.chatgpt.site/)
+- [Film home in English](https://ai-warshade.triplecity128.chatgpt.site/en.html)
+
+## Supplementary material with spoilers
+- [故事梗概与人物小传](https://ai-warshade.triplecity128.chatgpt.site/synopsis-zh.md)
+- [Story outline and character profiles](https://ai-warshade.triplecity128.chatgpt.site/synopsis-en.md)
+
+## Attribution
+- [Lin Zhou · 林舟 · Project and rights inquiries](https://github.com/jescode-stack/AI-Warshade)
+- © Lin Zhou. All rights reserved.

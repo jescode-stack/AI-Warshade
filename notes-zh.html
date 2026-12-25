@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091d33">
+<title>《AI战影：第七武器》 — 故事大纲与人物小传</title>
+<meta name="author" content="林舟">
+<meta name="description" content="林舟电影剧本《AI战影：第七武器》第一稿 v4 的创作阐述、完整故事大纲和十二位主要人物小传。含剧透。">
+<meta property="og:title" content="《AI战影：第七武器》 — 故事大纲与人物小传">
+<meta property="og:description" content="林舟电影剧本《AI战影：第七武器》第一稿 v4 的创作阐述、完整故事大纲和十二位主要人物小传。含剧透。">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="zh-Hans" href="notes-zh.html">
+<link rel="alternate" hreflang="en" href="notes-en.html">
+<link rel="alternate" type="text/markdown" href="synopsis-zh.md">
+<style>
+:root {
+  color-scheme:light; --ink:#152a3d; --deep:#091d33; --aqua:#78e4d7;
+  --sea:#006d68; --sub:#465e70; --rule:#d6e1e5; --paper:#fffefa;
+  --ui:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --book:Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  font:100%/1.55 var(--ui); scroll-padding-top:5rem;
+}
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--paper) }
+html:lang(zh) { --book:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif }
+a { color:var(--sea); text-decoration-thickness:1px; text-underline-offset:.27em }
+a:hover { text-decoration-thickness:2px }
+a:focus-visible { outline:3px solid #e89e35; outline-offset:4px }
+.wrap { width:min(100% - 3rem,45rem); margin-inline:auto }
+header { background:var(--deep); color:white; isolation:isolate; position:relative; overflow:hidden }
+header svg { position:absolute; z-index:-1; top:0; left:calc(50% + 7rem); width:39rem; height:100%; opacity:.77 }
+header a { color:white }
+.meta, .links, footer .wrap { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem 1.25rem }
+.links { padding:1.25rem 0; font-size:.91rem; font-weight:550 }
+.links .home { margin-right:auto }
+.links a { text-decoration:none }
+.links a:hover { text-decoration:underline }
+.links .read { color:var(--aqua) }
+.kicker { margin:2rem 0 .7rem; color:var(--aqua); font:600 .86rem/1.5 var(--ui); letter-spacing:.055em }
+h1 { max-width:100%; margin:0; font:600 clamp(2rem,5.3vw,3.1rem)/1.16 var(--book); letter-spacing:-.025em; text-wrap:balance }
+html:lang(zh) h1 { font-size:clamp(1.54rem,7.25vw,2.84rem); letter-spacing:0; margin-left:-.5em }
+.byline { margin:.8rem 0 .15rem; color:#eaf1f6; font-size:1rem }
+.meta { color:#bfd2df; font-size:.87rem; padding:.15rem 0 2.55rem; gap:.25rem 1rem }
+nav { position:sticky; top:0; background:var(--paper); border-bottom:1px solid var(--rule); z-index:2 }
+nav .wrap { display:flex; align-items:stretch; gap:clamp(.7rem,4.5vw,2.25rem) }
+nav a { display:flex; align-items:center; text-decoration:none; min-height:3.65rem; font-size:.94rem; font-weight:650; box-shadow:inset 0 -2px transparent }
+nav a:hover, nav a[aria-current] { box-shadow:inset 0 -3px var(--sea) }
+aside { margin:2.15rem 0 0; padding:.1rem 0 .1rem 1rem; border-left:3px solid var(--sea); font:400 .94rem/1.7 var(--ui); color:var(--sub) }
+aside strong { display:block; color:var(--sea); margin-bottom:.15rem }
+section { padding:3.4rem 0 2.25rem }
+section + section { border-top:1px solid var(--rule) }
+h2 { display:flex; align-items:baseline; gap:.7rem; margin:0 0 1.35rem; font:650 clamp(1.7rem,4.8vw,2.1rem)/1.25 var(--book); letter-spacing:-.02em }
+h2 span { color:var(--sea); font:600 .84rem/1.25 var(--ui); letter-spacing:.09em }
+section p { margin:0 0 1.24em; font:400 1.235rem/1.72 var(--book); text-wrap:pretty; overflow-wrap:break-word; orphans:3; widows:3 }
+html:lang(zh) section p { font-size:1.175rem; line-height:1.97; letter-spacing:.018em; line-break:strict; text-align:justify }
+#characters h2 { margin-bottom:2rem }
+.character { padding-bottom:.5rem }
+.character + .character { border-top:1px solid var(--rule); padding-top:1.55rem }
+h3 { margin:0 0 .55rem; color:var(--sea); font:650 1.18rem/1.4 var(--ui) }
+footer { border-top:1px solid var(--rule) }
+footer .wrap { padding:1.7rem 0 2.5rem; justify-content:space-between; font-weight:550; font-size:.94rem }
+footer a { display:flex; align-items:center; min-height:2.75rem }
+@media(max-width:42rem) {
+  .wrap { width:calc(100% - 2.4rem) }
+  .links { font-size:.84rem; gap:.7rem 1rem }
+  header svg { left:45%; opacity:.35; width:28rem }
+  .kicker { margin-top:1.2rem; font-size:.78rem }
+  .meta { padding-bottom:1.7rem; font-size:.8rem }
+  .byline { font-size:.92rem }
+  nav .wrap { justify-content:space-between; gap:.4rem }
+  nav a { min-height:3.4rem; font-size:clamp(.76rem,3.6vw,.9rem) }
+  #characters h2 { margin-bottom:1.75rem }
+  section { padding:2.6rem 0 1.6rem }
+  section p { font-size:1.16rem; line-height:1.66 }
+  html:lang(zh) section p { font-size:1.09rem; line-height:1.9 }
+  aside { margin-top:1.6rem; font-size:.88rem }
+}
+@media print {
+  :root { --ink:#000; --sea:#173d47; --paper:white }
+  nav, footer, .links, header svg { display:none }
+  .wrap { width:100% }
+  header, .kicker, .byline, .meta { background:white; color:black }
+  .meta { padding:0 }
+  section { padding:1rem 0 0 }
+  .character, h2, h3 { break-inside:avoid }
+  h2, h3 { break-after:avoid }
+  section p, html:lang(zh) section p { font-size:12pt; line-height:1.5 }
+}
+</style>
+</head>
+<body id="top">
+<header>
+  
+<svg width="630" height="320" viewBox="0 0 630 320" fill="none" aria-hidden="true" focusable="false">
+ <g transform="rotate(-28 330 173)" stroke="#6acbc0">
+  <ellipse cx="330" cy="173" rx="310" ry="82" stroke-opacity=".32"/>
+  <ellipse cx="330" cy="173" rx="287" ry="117" stroke-opacity=".24"/>
+  <ellipse cx="330" cy="173" rx="243" ry="162" stroke-opacity=".19"/>
+  <circle cx="330" cy="173" r="97" stroke-opacity=".28"/>
+  <circle cx="87" cy="173" r="3.8" fill="#8ce4d8"/>
+  <circle cx="166" cy="106" r="2" fill="#8ce4d8"/>
+  <circle cx="330" cy="255" r="6" fill="#8ce4d8"/>
+ </g>
+</svg>
+  <div class="wrap">
+    <div class="links">
+      <a class="home" href="index.html">← 电影主页</a>
+      <a id="switch" lang="en" hreflang="en" href="notes-en.html">English</a>
+      <a class="read" href="read-zh.html">阅读完整剧本 →</a>
+    </div>
+    <p class="kicker">故事大纲与人物小传</p>
+    <h1>《AI战影：第七武器》</h1>
+    <p class="byline">原著、编剧　林舟</p>
+    <div class="meta"><span>电影剧本 · 第一稿 v4</span><span>附录更新于<time datetime="2026-09-25">2026 年 9 月 25 日</time></span></div>
+  </div>
+</header>
+<nav aria-label="附录目录"><div class="wrap"><a href="#statement">创作阐述</a><a href="#synopsis">故事大纲</a><a href="#characters">人物小传</a></div></nav>
+<main class="wrap">
+<aside><strong>含完整剧透</strong>下文揭示故事结局。大纲和人物小传中的个别细节与电影剧本有出入，以电影剧本为准。</aside>
+<section id="statement" aria-labelledby="h0">
+<h2 id="h0"><span aria-hidden="true">01</span>创作阐述</h2>
+<p id="n0002">未来，仙女系天蓝星，人类在云端虚拟空间中制造和圈禁了众多虚拟人：AI人。AI人云于被AI叛军头目复仇狼追杀，卓宇帮助云于逃离云端，谁料卷入复仇狼精心策划的阴谋中，引发了人类与AI人之间的战争。</p>
+<p id="n0003">本片涉及机器人、AI、智能仿生人等科技，从人性、伦理、社会等维度，来思索和探讨人工智能和人类未来的可能性。</p>
+</section>
+<section id="synopsis" aria-labelledby="h1">
+<h2 id="h1"><span aria-hidden="true">02</span>故事大纲</h2>
+<p id="n0005">未来，仙女系，蓝塞星系，天蓝星。人类在云端虚拟空间中制造和圈禁了众多具有高度自我意识的AI虚拟人，“AI人”，为人类执行各种任务，完成各种工作。</p>
+<p id="n0006">天蓝星和相邻的塞姆星发生冲突，AI人的反叛组织“AI军”趁机暴乱，“AI军”的一个头目“复仇狼”带人占领了云端的“大统领办公室”，控制现实世界中的机器人和仿生人大闹大统领府，并窃取了机密文件，文件包含天蓝星的最高机密：“反物质武器”。</p>
+<p id="n0007">“安全联动中心”的组长卓宇和战友们借助虚拟现实设备进入云端，平息暴乱。卓宇跳窗追击复仇狼，却被和自己长得一模一样的蒙面AI人拦截。</p>
+<p id="n0008">卓宇等人审讯复仇狼，获悉叛军意图勾结塞姆星人起事，利用神秘的“第七武器”打败人类。而这一切的背后，是神秘的“AI云”。“AI云”还声称会有“天选之人”帮助叛军获取“第七武器”。</p>
+<p id="n0009">大家推测“第七武器”就是反物质武器。大统领一声令下，全天蓝星展开对失窃的“反物质武器”机密文件的搜捕。</p>
+<p id="n0010">卓宇住在郊区公寓。几年前，女友患病去世，卓宇把她的意识上传到云端制造了AI人“丽晴”，又上传自己的意识制造了AI人“云于”陪伴“丽晴”。自己则和机器人小岱在现实世界相依为命。</p>
+<p id="n0011">这天，突然有人到访，长得和卓宇一模一样，原来是“云于”在云端操控的仿生人。在卓宇的逼问下，云于承认，他就是那天在云端拦截卓宇的蒙面人，但声称自己是被胁迫的，说他如今被“天蓝星管理局”和叛军双方追杀，时刻面临被“删除”和被“格式化”的危险，请求卓宇帮助他逃离云端。</p>
+<p id="n0012">从云于口中得知：多年前，“法家其”等人研制了“意识迁移器”，能够把AI人的意识迁移到仿生人中让其获得自由。天蓝星当局发现后，严令销毁，并流放了法家其等人。然而，“迁移器”的软件并没有被完全销毁，仅存一份封禁在了云端某处。最近又有传闻，法家其20年前回到了天蓝星，再次造出了硬件。</p>
+<p id="n0013">得知这些，云于和卓宇二人谋划：在云端找到软件，随后在现实世界找到法家其及其制造的硬件，把云于的意识迁移到仿生人中。</p>
+<p id="n0014">卓宇利用职权打通关卡，协助云于进入云端中的“3号禁地”，寻找软件。软件被各款游戏封印。两人经过两轮游戏，惊险过关，拿到了软件。</p>
+<p id="n0015">“3号禁地”开启自毁，霎时间天崩地裂。二人惊险逃命。途中遭遇趁乱越狱的复仇狼一伙，双方驾快艇和飞行摩托在水面大战。云于险些被复仇狼“删除”；卓宇被“强行下线”。</p>
+<p id="n0016">此时天蓝星陷入一片混乱：管理局抓捕了几个叛军，搜出了天蓝星人类基因研究方面的机密，而这些机密可用来制造能杀伤人类却对AI人毫发无伤的“基因武器”。消息传出，引起极大恐慌。</p>
+<p id="n0017">卓宇二人由此断定：“第七武器”并非反物质武器，而是基因武器，叛军大闹大统领府窃取有关“反物质武器”的最高机密其实是烟幕弹，而“天选之人”就是复仇狼。决定尽快找到法家其，让云于获得自由，前去阻止复仇狼获得基因武器。</p>
+<p id="n0018">卓宇二人乔装打扮，混进“星际旅行中心”，拿到20年前入境天蓝星的旅客名单，日夜排查，最终找到法家其操控的机器人，见到了传说中的“迁移器”。二人上传软件操作硬件，把云于在云端的意识迁移到了仿生人体内，终于让云于获得了自由。</p>
+<p id="n0019">谁知复仇狼带人闯入，控制了卓宇。卓宇这才醒悟：中了复仇狼的计，云于和叛军是一伙的，受复仇狼指使，利用卓宇寻获“迁移器”软、硬件。原来叛军早就谋划反叛，之所以迟迟不敢发动，是因为惧怕人类的“终极武器”：在现实世界物理摧毁云端和AI人。要确保反叛成功，势必需要用“迁移器”让一批AI人脱离云端控制，在现实世界挫败人类的“终极武器”。</p>
+<p id="n0020">AI人发起战争。人类溃不成军，最终决定使用“终极武器”物理毁灭云端和所有的AI人。然而，复仇狼率领一批获得了自由的仿生人挫败了人类的企图。AI人赢得了战争。</p>
+<p id="n0021">复仇狼向狱中的卓宇揭秘他的阴谋和圈套：暗中挑起天蓝星和塞姆星的冲突，大闹大统领府窃取“反物质武器”机密，散布有关“基因武器”的流言等等，都是烟幕弹，意在调虎离山，掩护云于利用卓宇寻获“迁移器”。所谓的“第七武器”就是“迁移器”，“天选之人”正是云于和卓宇。而最让人震惊的是：躲在这一切背后的“AI云”，竟是常年陪伴卓宇的机器人小岱。</p>
+<p id="n0022">卓宇成了人类历史上最大的罪人，心如死灰。云于醒悟过来，趁复仇狼押送卓宇的途中救下卓宇。在法家其等人的接应下，潜入“星际旅行中心”，偷驾飞船，摆脱复仇狼的围追堵截，前往相邻的R星球。</p>
+<p id="n0023">原来叛军已经派人秘密运送“迁移器”前往R星球，以协助R星球AI人发动和赢得对R星人的战争。</p>
+<p id="n0024">卓宇几人及时赶到R星球，成功地摧毁了复仇狼运往R星球的“迁移器”，挫败了R星球AI人的反叛。R星人发誓要协助S星人收复家园。</p>
+<p id="n0025">至此，“第一次AI战争”正式在广袤的仙女系和银河系中拉开帷幕。经过史诗般的权谋和斗争、合纵与连横、战争与和平，人类和AI人最终握手言和。双方意识到，谁也赢不了谁，谁也离不开谁：人类需要AI人操纵机器为自己服务，AI人需要人类开发和维护各种设施来承载和运行云端和AI。</p>
+</section>
+<section id="characters" aria-labelledby="h2">
+<h2 id="h2"><span aria-hidden="true">03</span>主要人物小传</h2>
+<article class="character" id="zhuo-yu"><h3>卓宇</h3>
+<p id="n0028">卓宇：男，“安全联动中心”二组组长，二十七、八岁，185左右，身材壮硕。胆大心细，又非常感性，共情能力强，渴望友情、爱情，爱思考，善于思考。</p>
+<p id="n0029">他同情“AI人”云于，帮助云于历尽万难找到“意识迁移器”的软件和制造硬件的法家其，把云于的意识迁移到仿生人中，让云于获得自由，逃离云端。谁料被卷入精心策划的阴谋中，引发了一场人类与AI人之间的战争，成为人类的罪人。</p>
+</article>
+<article class="character" id="yun-yu"><h3>云于</h3>
+<p id="n0030">云于：男，卓宇上传意识到云端制造的“AI人”，外形上和卓宇很相像，只是比卓宇看起来年轻五岁左右。性格和卓宇近似，只是更冲动，更“天真”一些。</p>
+<p id="n0031">他身手敏捷，胆识过人。为了AI人的自由，甘冒生命危险，却被“AI军”头目“复仇狼”摆了一刀，欺骗和利用卓宇，陷卓宇于不义。但最终醒悟，营救卓宇。</p>
+</article>
+<article class="character" id="revenge-wolf"><h3>复仇狼</h3>
+<p id="n0032">复仇狼：男，“AI军”的头目，四十左右，瘦高，凶悍，狡猾。</p>
+<p id="n0033">他誓要带领AI人获得自由，是AI人反叛行动的主要策划人和领头人之一，是追杀卓宇和云于的主力。他利用云于欺骗卓宇获得“意识迁移器”，发动对人类的战争。</p>
+</article>
+<article class="character" id="the-president"><h3>大统领</h3>
+<p id="n0034">大统领：男，天蓝星的大统领，五十左右，心宽体胖。</p>
+</article>
+<article class="character" id="the-intelligence-director"><h3>情报署长</h3>
+<p id="n0035">情报署长：男，四十出头。“天蓝星情报总署”负责人，参与审讯复仇狼。</p>
+</article>
+<article class="character" id="xiaodai"><h3>小岱</h3>
+<p id="n0036">小岱：机器人，自小陪伴在卓宇身边。实为AI人反叛组织的幕后主使。</p>
+</article>
+<article class="character" id="fa-jiaqi"><h3>法家其</h3>
+<p id="n0037">法家其：男，十三位制造“意识迁移器”的科学家之一，白发苍苍的清癯科学家形象，睿智，博学，充满爱心。</p>
+<p id="n0038">他心系英年早逝的同事云中旭，为了“复活”中旭，保存了他的意识，和其他十二位科学家合作研发了意识迁移器，因而被流放R星。后以“云中旭”的身份返回S星球，临死时上传意识制造了AI人，操控现实世界的机器人，再次制造了“意识迁移器”硬件。</p>
+</article>
+<article class="character" id="dongfang-xiaoshan"><h3>东方晓山</h3>
+<p id="n0039">东方晓山：男，“安联中心”一组组长，卓宇的同事，三十五左右。勇猛，正义感十足。</p>
+</article>
+<article class="character" id="bian-qin"><h3>边沁</h3>
+<p id="n0040">边沁：男，“安联中心”安全二组的“组长”，卓宇的同事，二十五六，有些油滑。</p>
+</article>
+<article class="character" id="liqing"><h3>丽晴</h3>
+<p id="n0041">丽晴：女，卓宇恋人的AI人，二十一岁青春靓丽的女孩形象。很聪明，但有些胆小。</p>
+</article>
+<article class="character" id="qiao-na"><h3>乔娜</h3>
+<p id="n0042">乔娜：女，“安联中心”主任，卓宇的上司，四十左右。八面玲珑，职场、官场老油条。</p>
+</article>
+<article class="character" id="feng-yuewen"><h3>封月雯</h3>
+<p id="n0043">封月雯：女，“安联中心”三组组长，乔娜主任的心腹。</p>
+</article>
+</section>
+</main>
+<footer><div class="wrap">
+  <a href="read-zh.html">阅读完整剧本 →</a>
+  <a download href="synopsis-zh.md">下载 Markdown 文稿</a>
+  <a href="#top">回到页首 ↑</a>
+</div></footer>
+<script>
+const sections = [...document.querySelectorAll('main section')];
+const links = [...document.querySelectorAll('nav a')];
+const lang = document.getElementById('switch');
+const target = lang.getAttribute('href');
+let current;
+function mark() {
+  const viewed = sections.filter(s => s.getBoundingClientRect().top < innerHeight * .36);
+  const next = viewed[viewed.length-1] || null;
+  if (current === next) return;
+  current = next;
+  const hash = next ? '#' + next.id : '';
+  links.forEach(link => {
+    if (link.hash === hash) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+  lang.href = target + hash;
+}
+mark();
+addEventListener('scroll', mark, {passive:true});
+addEventListener('resize', mark);
+</script>
+</body>
+</html>
